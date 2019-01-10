@@ -819,7 +819,7 @@ Now, let's look for sequence homologies by just searching our predicted protein 
 Using our predicted protein sequences, let's also run a HMMER search against the Pfam database, and identify conserved domains that might be indicative or suggestive of function:
 
     % hmmscan --cpu 2 --domtblout TrinotatePFAM.out \
-              ../data/trinotate_data/Pfam-A.hmm \
+              ../../trinotate_databases/Pfam-A.hmm \
               Trinity.fasta.transdecoder.pep
 
 >Note, hmmscan might take a few minutes to run.
@@ -845,7 +845,7 @@ Take a look at the output file:
     TRINITY_DN33_c0_g1_i1|m.174     SignalP-4.0     SIGNAL  1       19      0.631   .       .       YES
     ....
 
->How many of your proteins are predicted to encode signal peptides?
+>How many of your proteins are predicted to encode signal peptides?  Hint: use the unix command 'wc' on the output file.
 
 
 ## Preparing and Generating a Trinotate Annotation Report
@@ -864,9 +864,9 @@ As a sanity check, be sure you're currently located in your 'Trinotate/' working
 
 Copy the provided Trinotate.sqlite boilerplate database into your Trinotate working directory like so:
 
-     %  cp ../data/trinotate_data/Trinotate.boilerplate.sqlite  Trinotate.sqlite
+     %  cp ../../trinotate_databases/Trinotate.sqlite Trinotate.sqlite
 
-
+>the above file copy takes a moment, as the file is relatively large.
 
 Load your Trinotate.sqlite database with your Trinity transcripts and predicted protein sequences:
     
