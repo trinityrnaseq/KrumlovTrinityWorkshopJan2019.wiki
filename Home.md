@@ -1,5 +1,7 @@
 # De novo RNA-Seq Assembly, Annotation, and Analysis Using Trinity and Trinotate
 
+>part of the Krumlov 2019 workshop <http://evomics.org/workshops/workshop-on-genomics/2019-workshop-on-genomics-cesky-krumlov/>
+
 The following details the steps involved in:
 
 *	Generating a Trinity de novo RNA-Seq assembly
